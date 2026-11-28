@@ -52,6 +52,15 @@
             }
         }
 
+        // Ana menüye dönünce oyunu "başlamadı" durumuna getirir
+        public void ReturnToMenu()
+        {
+            Score = 0;
+            Speed = StartSpeed;
+            IsRunning = false;
+            IsGameOver = false;
+        }
+
         // En yüksek skoru dosyadan okur, dosya yoksa ya da bozuksa 0 döner
         private static int LoadHighScore()
         {
